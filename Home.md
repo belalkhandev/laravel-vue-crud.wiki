@@ -1,1 +1,1 @@
-Welcome to the laravel-vue-crud wiki!
+[Installation Guide](https://github.com/belalkhandev/laravel-vue-crud/wiki/Installation-Guide)
